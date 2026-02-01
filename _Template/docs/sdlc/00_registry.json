@@ -1,0 +1,14 @@
+{
+  "registryId": "project.sdlc-processes",
+  "version": "0.1.0",
+  "processes": [
+    {
+      "sdlcId": "sdlc.main",
+      "slug": "main",
+      "path": "docs/sdlc/00_Main/",
+      "goal": "Основной SDLC проекта: status → BA → architecture → specs → QA.",
+      "goalShort": "Основной SDLC (00_Main).",
+      "domainTags": ["main", "status", "ba", "architecture", "specs", "qa", "operations"]
+    }
+  ]
+}
